@@ -32,7 +32,17 @@ pip install requests PyPDF2 cairosvg progressbar2
 
 ### 2. Obtendo a URL da Página
 
-Este script requer que você encontre manualmente a URL de uma das páginas do livro, pois ela contém o token de acesso temporário.
+Este script requer a URL de uma das páginas do livro, pois ela contém um token de acesso temporário.
+
+> **⚠️ DICA IMPORTANTE SOBRE O TOKEN DE ACESSO**
+>
+> O link da página (`p1.svgz...`) contém uma chave de acesso (`_token_`) que **expira em cerca de 60 segundos** após a publicação ser carregada no navegador.
+>
+> No entanto, assim que você vira a primeira página no visualizador e o link `.svgz` aparece na aba "Rede", **esse token se torna válido por mais tempo** (geralmente até você fechar a aba).
+>
+> **Em resumo:** Após abrir a publicação, realize os passos abaixo sem muita demora para garantir que o token copiado ainda esteja ativo.
+
+Siga os passos para obter o link:
 
 1.  Abra a publicação do Calaméo no seu navegador.
 2.  Pressione `F12` para abrir as **Ferramentas de Desenvolvedor**.
@@ -40,6 +50,7 @@ Este script requer que você encontre manualmente a URL de uma das páginas do l
 4.  No campo de filtro, digite `.svgz`.
 5.  Role algumas páginas do livro no visualizador do Calaméo até que um arquivo apareça na lista (ex: `p1.svgz`, `p2.svgz`...).
 6.  Clique com o botão direito no nome do arquivo, vá em **Copiar** > **Copiar endereço do link**.
+7.  Este é o link que você deve colar no primeiro campo do programa.
 
 ![Como encontrar a URL](https://github.com/rbmeneses/Downloader-Calameo-via-link-de-p-gina-/blob/main/camaleo2.PNG)
 
