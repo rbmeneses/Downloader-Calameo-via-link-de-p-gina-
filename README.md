@@ -58,7 +58,7 @@ Siga os passos para obter o link:
 
 1.  Execute o script Python:
     ```bash
-    python Calameo_Download.py
+    python Calameo_Download3.py
     ```
 2.  **Cole a URL** que você copiou no primeiro campo.
 3.  Digite o **número total de páginas** da publicação.
